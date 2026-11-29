@@ -9,3 +9,9 @@
 - 2026-11-28 · story 09:00 · Canva Domingo de sol: "Sábado & / Festa & / Piscina" (DAHbrggMHzE) · rascunho
 - (terça 24/11 Pool Party e quinta 26/11 foto piscina já estavam em rascunho desde a configuração — não duplicados)
 - Contagem nov/2026: 6 publicados + 7 rascunhos (22, 23, 24, 25, 26, 27, 28) = 13 de 20
+- 2026-11-30 · story 09:00 · Canva Domingo de sol: "Dezembro / é festa & / piscina" (DAHcVkmjwho) · rascunho
+- 2026-12-01 · feed 11:30 · Canva Pool Party: "Faça aqui a sua / CONFRA / de fim de ano" + Empresas, Escolas, Família, Amigos (DAHcVo-gA5A) · rascunho
+- 2026-12-02 · story 09:00 · foto piscina-com-caramanchao (gerador foto, logo nova) · rascunho
+- 2026-12-04 · feed 11:30 · foto_card kids-toboga-cama-elastica: "Diversão garantida no Espaço Kids" / "Com monitoras para a criançada" · rascunho
+- 2026-12-05 · story 09:00 · Canva Domingo de sol: "Sua confra / de fim de / ano aqui!" (DAHcVv-g6F0) · rascunho
+- Contagem nov/2026: 14 de 20 (13 publicados + story 30/11). Contagem dez/2026: 4 rascunhos até 05/12.
