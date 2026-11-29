@@ -1,0 +1,17 @@
+[
+ {
+  "arquivo": "artes/2026-11-30/story-qua-foto.jpg",
+  "formato": "story",
+  "tipo": "foto",
+  "foto": "fotos/piscina-com-caramanchao.jpg"
+ },
+ {
+  "arquivo": "artes/2026-11-30/feed-sex-kids.jpg",
+  "formato": "feed",
+  "tipo": "foto_card",
+  "foto": "fotos/kids-toboga-cama-elastica.jpg",
+  "titulo": "Diversão garantida no Espaço Kids",
+  "subtitulo": "Com monitoras para a criançada",
+  "fundo": "ambar"
+ }
+]
