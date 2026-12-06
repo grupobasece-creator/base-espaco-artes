@@ -15,3 +15,5 @@
 - 2026-12-04 · feed 11:30 · foto_card kids-toboga-cama-elastica: "Diversão garantida no Espaço Kids" / "Com monitoras para a criançada" · rascunho
 - 2026-12-05 · story 09:00 · Canva Domingo de sol: "Sua confra / de fim de / ano aqui!" (DAHcVv-g6F0) · rascunho
 - Contagem nov/2026: 14 de 20 (13 publicados + story 30/11). Contagem dez/2026: 4 rascunhos até 05/12.
+- 2026-12-08 · feed 11:30 · mosaico (deck mesas/cadeiras + texturas de toalha dourada/vermelha): "Toalhas e capas de cadeira pra sua festa", selo "Fim de Ano" — alugamos toalha de mesa + capa de cadeira, valor sob consulta · rascunho
+- Contagem dez/2026: 4 publicados (01, 02, 04, 05) + 1 rascunho (08) = 5 de 20.
