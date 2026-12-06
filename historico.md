@@ -17,3 +17,9 @@
 - Contagem nov/2026: 14 de 20 (13 publicados + story 30/11). Contagem dez/2026: 4 rascunhos até 05/12.
 - 2026-12-08 · feed 11:30 · mosaico (deck mesas/cadeiras + texturas de toalha dourada/vermelha): "Toalhas e capas de cadeira pra sua festa", selo "Fim de Ano" — alugamos toalha de mesa + capa de cadeira, valor sob consulta · rascunho
 - Contagem dez/2026: 4 publicados (01, 02, 04, 05) + 1 rascunho (08) = 5 de 20.
+- 2026-12-07 · story 09:00 · Canva Domingo de sol: "Bora / planejar / a confra?" (DAHc_kUHEG8) · rascunho
+- (terça 08/12 já tinha rascunho de feed — mosaico toalhas — não duplicado)
+- 2026-12-09 · story 09:00 · foto piscina-vista-de-cima (noite, gerador foto, logo nova) · rascunho
+- 2026-12-11 · feed 11:30 · Canva foto (DAHbgAMIXZY → DAHc_hrWfcc), foto dec-pool-party: "Aniversário nas / férias é aqui!" / "Piscina • Decoração temática • Espaço Kids" · rascunho
+- 2026-12-12 · story 09:00 · Canva Domingo de sol: "Férias & / festa & / piscina" (DAHc_rWtLAE) · rascunho
+- Contagem dez/2026: 4 publicados (01, 02, 04, 05) + 5 rascunhos (07, 08, 09, 11, 12) = 9 de 20.
