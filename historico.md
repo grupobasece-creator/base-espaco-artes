@@ -15,7 +15,7 @@
 - 2026-12-04 · feed 11:30 · foto_card kids-toboga-cama-elastica: "Diversão garantida no Espaço Kids" / "Com monitoras para a criançada" · rascunho
 - 2026-12-05 · story 09:00 · Canva Domingo de sol: "Sua confra / de fim de / ano aqui!" (DAHcVv-g6F0) · rascunho
 - Contagem nov/2026: 14 de 20 (13 publicados + story 30/11). Contagem dez/2026: 4 rascunhos até 05/12.
-- 2026-12-08 · feed 11:30 · mosaico (deck mesas/cadeiras + toalha dourada + toalhas-cores-1): "Toalhas de mesa em várias cores pra sua festa", selo "Fim de Ano", valor sob consulta (corrigido em 06/12: o dono reclamou que falava de capa de cadeira sem ter foto — capa de cadeira NÃO está nos fatos do espaço, não citar) · rascunho
+- 2026-12-08 · feed 11:30 · mosaico só de toalhas (toalhas-cores-1 + toalha dourada + toalha vermelha; trocado de novo em 06/12 porque a foto do deck não tinha toalha — mosaico de toalhas deve mostrar SÓ fotos de toalha): "Toalhas de mesa em várias cores pra sua festa", selo "Fim de Ano", valor sob consulta (corrigido em 06/12: o dono reclamou que falava de capa de cadeira sem ter foto — capa de cadeira NÃO está nos fatos do espaço, não citar) · rascunho
 - Contagem dez/2026: 4 publicados (01, 02, 04, 05) + 1 rascunho (08) = 5 de 20.
 - 2026-12-07 · story 09:00 · Canva Domingo de sol: "Bora / planejar / a confra?" (DAHc_kUHEG8) · rascunho
 - (terça 08/12 já tinha rascunho de feed — mosaico toalhas — não duplicado)
