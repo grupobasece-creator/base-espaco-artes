@@ -65,6 +65,10 @@ Passos (plano B / geral):
   chamada para WhatsApp, lembrete de fim de ano em novembro/dezembro.
 - Datas comemorativas brasileiras da semana (Dia das Crianças, Natal, Réveillon, Dia dos Pais etc.) têm prioridade.
 - O dono **não gosta de texto em cima de fotos**: texto sempre fora da foto (foto_card/mosaico) ou só logo (foto).
+- A ARTE SÓ MOSTRA O QUE O TEXTO FALA, E O TEXTO SÓ FALA DO QUE TEM FOTO (dono reclamou em 06/12: post de
+  "toalhas e capas de cadeira" sem foto de capa e com foto de mesa sem toalha). Post de toalhas = só fotos de toalha.
+- Capa de cadeira: NÃO citar enquanto não houver foto real em `fotos/` (ex.: `capa-de-cadeira*.jpg`). Quando o dono
+  mandar a foto, pode fazer um post de toalhas + capas. Nunca usar foto da internet/banco de imagem como se fosse do espaço.
 
 ## Fatos do espaço (só usar estes)
 - Base Espaço de Eventos, Av. Pasteur, 271 – Cristo Redentor, Fortaleza-CE. Antigo Soul Pop Lounge; agora é do Grupo Base.
