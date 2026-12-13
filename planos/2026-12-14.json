@@ -1,0 +1,17 @@
+[
+ {
+  "arquivo": "artes/2026-12-14/story-qua-foto.jpg",
+  "formato": "story",
+  "tipo": "foto",
+  "foto": "fotos/visao-geral-da-piscina-e-deck.jpg"
+ },
+ {
+  "arquivo": "artes/2026-12-14/feed-sex-ferias.jpg",
+  "formato": "feed",
+  "tipo": "foto_card",
+  "foto": "fotos/piscina.jpg",
+  "titulo": "Férias de janeiro pedem piscina!",
+  "subtitulo": "Reserve a data da sua festa",
+  "fundo": "escuro"
+ }
+]
