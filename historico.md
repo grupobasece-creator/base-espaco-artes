@@ -23,3 +23,9 @@
 - 2026-12-11 · feed 11:30 · Canva foto (DAHbgAMIXZY → DAHc_hrWfcc), foto dec-pool-party: "Aniversário nas / férias é aqui!" / "Piscina • Decoração temática • Espaço Kids" · rascunho
 - 2026-12-12 · story 09:00 · Canva Domingo de sol: "Férias & / festa & / piscina" (DAHc_rWtLAE) · rascunho
 - Contagem dez/2026: 4 publicados (01, 02, 04, 05) + 5 rascunhos (07, 08, 09, 11, 12) = 9 de 20.
+- 2026-12-14 · story 09:00 · Canva Domingo de sol: "Bom dia & / boa / semana!" (DAHdpoym8Ow) · rascunho
+- 2026-12-15 · feed 11:30 · Canva Pool Party: "Antecipe o seu / NATAL / na Piscina" + Piscina, Churrasqueira, Som e mesas, Espaço Kids (DAHdpsEdkdc) · rascunho
+- 2026-12-16 · story 09:00 · foto visao-geral-da-piscina-e-deck (gerador foto, logo nova) · rascunho
+- 2026-12-18 · feed 11:30 · foto_card piscina.jpg, fundo escuro: "Férias de janeiro pedem piscina!" / "Reserve a data da sua festa" · rascunho
+- 2026-12-19 · story 09:00 · Canva Domingo de sol: "Férias de / janeiro? / Reserve!" (DAHdptQa1Mg) · rascunho
+- Contagem dez/2026: 5 publicados (01, 02, 04, 05, 07) + 4 rascunhos de 08–12 não publicados + 5 rascunhos (14–19) = no máx. 14 de 20. Semana 21–27: até 6 (24 e 25 fechado).
