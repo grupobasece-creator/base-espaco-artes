@@ -29,3 +29,9 @@
 - 2026-12-18 · feed 11:30 · foto_card piscina.jpg, fundo escuro: "Férias de janeiro pedem piscina!" / "Reserve a data da sua festa" · rascunho
 - 2026-12-19 · story 09:00 · Canva Domingo de sol: "Férias de / janeiro? / Reserve!" (DAHdptQa1Mg) · rascunho
 - Contagem dez/2026: 5 publicados (01, 02, 04, 05, 07) + 4 rascunhos de 08–12 não publicados + 5 rascunhos (14–19) = no máx. 14 de 20. Semana 21–27: até 6 (24 e 25 fechado).
+- 2026-12-21 · story 09:00 · Canva Domingo de sol: "Feliz / semana de / Natal!" (DAHeTivsThc) · rascunho
+- 2026-12-22 · feed 11:30 · Canva Pool Party: "Comemore o seu / VERÃO / com a gente" + Piscina, Churrasqueira, Som e Mesas, Espaço Kids (DAHeThiXcls) · rascunho
+- 2026-12-23 · story 09:00 · foto baloes-na-piscina (gerador foto, logo nova) · rascunho
+- 2026-12-25 · feed 11:30 · mosaico noite (piscina-vista-de-cima + arandela + encerramento-de-expediente): "Feliz Natal! Obrigado por celebrar com a gente", selo "Feliz Natal" (legenda avisa que está fechado no dia) · rascunho
+- 2026-12-26 · story 09:00 · Canva Domingo de sol: "Janeiro / é festa / na Base!" (DAHeTqbvZK0) · rascunho
+- Contagem dez/2026 (Metricool em 20/12): 11 publicados + 3 rascunhos antigos não publicados (16, 18, 19 — datas já passaram) + 5 novos (21–26) = 16 publicados no máx. se o dono aprovar tudo (19 se contar os antigos). Semana 28–31: no máx. 1–4 (31/12 fechado).
