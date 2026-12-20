@@ -1,0 +1,16 @@
+[
+ {
+  "arquivo": "artes/2026-12-21/story-qua-foto.jpg",
+  "formato": "story",
+  "tipo": "foto",
+  "foto": "fotos/baloes-na-piscina.jpg"
+ },
+ {
+  "arquivo": "artes/2026-12-21/feed-sex-natal.jpg",
+  "formato": "feed",
+  "tipo": "mosaico",
+  "fotos": ["fotos/piscina-vista-de-cima.jpg", "fotos/arandela.jpg", "fotos/encerramento-de-expediente.jpg"],
+  "titulo": "Feliz Natal! Obrigado por celebrar com a gente",
+  "selo": "Feliz Natal"
+ }
+]
