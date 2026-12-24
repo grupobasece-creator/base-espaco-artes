@@ -35,3 +35,4 @@
 - 2026-12-25 · feed 11:30 · mosaico noite (piscina-vista-de-cima + arandela + encerramento-de-expediente): "Feliz Natal! Obrigado por celebrar com a gente", selo "Feliz Natal" (legenda avisa que está fechado no dia) · rascunho
 - 2026-12-26 · story 09:00 · Canva Domingo de sol: "Janeiro / é festa / na Base!" (DAHeTqbvZK0) · rascunho
 - Contagem dez/2026 (Metricool em 20/12): 11 publicados + 3 rascunhos antigos não publicados (16, 18, 19 — datas já passaram) + 5 novos (21–26) = 16 publicados no máx. se o dono aprovar tudo (19 se contar os antigos). Semana 28–31: no máx. 1–4 (31/12 fechado).
+- 2026-12-26 · feed 11:30 · ARTE DO DONO (enviada no WhatsApp em 24/12): "Atenção! Último domingo livre para locação em janeiro — 31/01" · AGENDADO direto, a pedido do dono (não é rascunho)
