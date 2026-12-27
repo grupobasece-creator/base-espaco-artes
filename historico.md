@@ -36,3 +36,9 @@
 - 2026-12-26 · story 09:00 · Canva Domingo de sol: "Janeiro / é festa / na Base!" (DAHeTqbvZK0) · rascunho
 - Contagem dez/2026 (Metricool em 20/12): 11 publicados + 3 rascunhos antigos não publicados (16, 18, 19 — datas já passaram) + 5 novos (21–26) = 16 publicados no máx. se o dono aprovar tudo (19 se contar os antigos). Semana 28–31: no máx. 1–4 (31/12 fechado).
 - 2026-12-26 · feed 11:30 · ARTE DO DONO (enviada no WhatsApp em 24/12): "Atenção! Último domingo livre para locação em janeiro — 31/01" · AGENDADO direto, a pedido do dono (não é rascunho)
+- 2026-12-28 · story 09:00 · Canva Domingo de sol: "Reserve / sua festa / de 2027!" (DAHe9vidG_0) · rascunho
+- 2026-12-29 · feed 11:30 · Canva Pool Party: "Comemore as suas / FÉRIAS / na Piscina" + Aniversários, Família e Amigos, Dia de Piscina, Espaço Kids (DAHe9sVdqzo) · rascunho
+- 2026-12-30 · story 09:00 · foto piscina-lat (gerador foto, logo nova) · rascunho
+- 2027-01-01 · feed 11:30 · foto_card piscina-vista-de-cima (noite), fundo escuro: "Feliz 2027!" / "Que o ano novo venha cheio de festas" (legenda avisa que está fechado no dia) · rascunho
+- 2027-01-02 · story 09:00 · Canva Domingo de sol: "Seu verão / começa / aqui!" (DAHe9j4to5A) · rascunho
+- Contagem dez/2026 (Metricool em 27/12): 17 publicados + 3 rascunhos (28, 29, 30) = 20 de 20 se o dono aprovar tudo — NÃO criar mais nada em dezembro. Contagem jan/2027: 2 rascunhos (01 e 02/01).
