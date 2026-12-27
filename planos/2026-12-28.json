@@ -1,0 +1,17 @@
+[
+ {
+  "arquivo": "artes/2026-12-28/story-qua-foto.jpg",
+  "formato": "story",
+  "tipo": "foto",
+  "foto": "fotos/piscina-lat.jpg"
+ },
+ {
+  "arquivo": "artes/2026-12-28/feed-sex-ano-novo.jpg",
+  "formato": "feed",
+  "tipo": "foto_card",
+  "foto": "fotos/piscina-vista-de-cima.jpg",
+  "titulo": "Feliz 2027!",
+  "subtitulo": "Que o ano novo venha cheio de festas",
+  "fundo": "escuro"
+ }
+]
