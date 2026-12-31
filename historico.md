@@ -43,3 +43,4 @@
 - 2027-01-02 · story 09:00 · Canva Domingo de sol: "Seu verão / começa / aqui!" (DAHe9j4to5A) · rascunho
 - Contagem dez/2026 (Metricool em 27/12): 17 publicados + 3 rascunhos (28, 29, 30) = 20 de 20 se o dono aprovar tudo — NÃO criar mais nada em dezembro. Contagem jan/2027: 2 rascunhos (01 e 02/01).
 - 2026-12-31 23:59:55 · story @grupobasece (BUFFER, não Metricool) · vídeo do dono "Grupo Base — Feliz 2027! Onde tudo começa!" (videos/feliz-2027-grupo-base.mp4) · AGENDADO direto, a pedido do dono
+- 2026-12-31 23:59 · story @baseespacodeeventos (Metricool) · mesmo vídeo Feliz 2027 do Grupo Base · AGENDADO direto, a pedido do dono (Metricool só aceita minuto cheio). Contagem dez/2026: 19 publicados + este = 20 de 20.
